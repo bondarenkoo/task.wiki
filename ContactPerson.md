@@ -1,7 +1,7 @@
 Класс предназначен для обработки данных из xls, xlsx документа. 
 В нем содержится 10 полей:
 
-        private String fromName;
+      private String fromName;
 	private String signedName;
 	private String toName;
 	private String toPosition;
