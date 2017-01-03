@@ -16,10 +16,9 @@
         /**
 	 * @return
 	 */
-public String getFromName() {
+        public String getFromName() {
 		return fromName;
 	}
-
 	/**
 	 * @param fromName
 	 */
